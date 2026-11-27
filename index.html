@@ -8,20 +8,18 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <nav class="top-nav">
+        <a href="https://dvdatogro-123.github.io/PIA_PROGWEB_EQ1/" class="btn-volver confirm-link" data-destino="la página principal del equipo (PIA)">
+            <i class="fa-solid fa-arrow-left"></i> Volver
+        </a>
+    </nav>
+
     <header>
         <h1><i class="fa-solid fa-graduation-cap"></i> Mis opciones de becas universitarias</h1>
         <p><i class="fa-solid fa-user-graduate"></i> Alumno: Edgar Leonardo Guzmán Ibarra | Matrícula: 2148230</p>
     </header>
 
     <main>
-        <div id="info-alert" class="alert" role="alert">
-            <div class="alert-content">
-                <i class="fa-solid fa-circle-exclamation"></i>
-                <span><strong>Aviso importante:</strong> Selecciona una tarjeta para ver los detalles de la beca y acceder al enlace oficial de su convocatoria.</span>
-            </div>
-            <button id="close-alert" title="Cerrar alerta"><i class="fa-solid fa-xmark"></i></button>
-        </div>
-
         <div id="scholarship-container"></div>
 
         <div id="details-section" class="hidden">
@@ -39,10 +37,10 @@
     <footer>
         <p>Enlaces de consulta rápida:</p>
         <div class="footer-links">
-            <a href="https://www.uanl.mx/tramites/becas/" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.uanl.mx/tramites/becas/" target="_blank" rel="noopener noreferrer" class="confirm-link" data-destino="el Portal de Becas UANL">
                 <i class="fa-solid fa-building-columns"></i> Portal de Becas UANL
             </a>
-            <a href="https://www.fime.uanl.mx/" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.fime.uanl.mx/" target="_blank" rel="noopener noreferrer" class="confirm-link" data-destino="el Sitio Oficial de FIME">
                 <i class="fa-solid fa-gears"></i> Sitio Oficial FIME
             </a>
         </div>

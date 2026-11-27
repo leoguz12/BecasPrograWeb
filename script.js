@@ -39,15 +39,24 @@ const detailsTitle = document.getElementById("details-title");
 const detailsDesc = document.getElementById("details-desc");
 const detailsImg = document.getElementById("details-img");
 const detailsLink = document.getElementById("details-link");
-const infoAlert = document.getElementById("info-alert");
-const closeAlertBtn = document.getElementById("close-alert");
 
-closeAlertBtn.addEventListener("click", () => {
-    infoAlert.classList.add("hidden");
+// Alerta de confirmación antes de redirigir en el botón Volver y enlaces del footer
+document.querySelectorAll(".confirm-link").forEach(link => {
+    link.addEventListener("click", (e) => {
+        const destino = link.getAttribute("data-destino");
+        const confirmar = confirm(`⚠️ Alerta de redirección:\nEstás a punto de salir hacia ${destino}.\n\n¿Deseas continuar?`);
+        if (!confirmar) {
+            e.preventDefault();
+        }
+    });
 });
 
-detailsLink.addEventListener("click", () => {
-    alert(`Serás redirigido a la página oficial de: ${detailsTitle.textContent}`);
+// Alerta de confirmación antes de abrir el sitio oficial de la beca
+detailsLink.addEventListener("click", (e) => {
+    const confirmar = confirm(`⚠️ Alerta de redirección:\nVas a ser redirigido a la página oficial de:\n${detailsTitle.textContent}\n\n¿Deseas abrir este enlace?`);
+    if (!confirmar) {
+        e.preventDefault();
+    }
 });
 
 scholarships.forEach(scholarship => {
